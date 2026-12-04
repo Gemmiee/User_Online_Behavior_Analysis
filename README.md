@@ -5,6 +5,7 @@ This Python project performs **data cleaning, user profiling, segmentation, visu
 It combines **data analysis** and **machine learning** techniques to extract insights and identify users at risk of leaving.
 
 ---
+![screenshot](UserAnalysis.webp)
 
 ## 🚀 Features
 
